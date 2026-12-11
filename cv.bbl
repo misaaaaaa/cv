@@ -48,7 +48,6 @@
       \field{labeldatesource}{}
       \field{labeltitlesource}{title}
       \field{booktitle}{Encuentro Tsonami 2019: prácticas sonoras en contextos de crisis}
-      \field{edition}{[1re édition]}
       \field{editoratype}{collaborator}
       \field{isbn}{978-956-09669-0-2}
       \field{note}{{OCLC}: 1377543103}
@@ -88,7 +87,6 @@
       \field{labeldatesource}{}
       \field{labeltitlesource}{title}
       \field{booktitle}{Memoria {BASE} Tsonami 2018-2021: colón 2390}
-      \field{edition}{[1re édition]}
       \field{editoratype}{collaborator}
       \field{isbn}{978-956-09669-1-9}
       \field{note}{{OCLC}: 1377543157}
@@ -124,7 +122,7 @@
       \field{labeltitlesource}{shorttitle}
       \field{abstract}{Repositorio académico de la Universidad de Chile. Tesis, artículos y libros publicados en formato digital con distintos niveles de acceso}
       \field{langid}{spanish}
-      \field{note}{Accepted: 2024-04-29T16:21:13Z Publisher: Universidad de Chile}
+      \field{note}{Repositorio Académico de la Universidad de Chile}
       \field{shorttitle}{Amplificar la duda}
       \field{title}{Amplificar la duda: exploraciones mediales sobre las sensibilidades extrañas}
       \field{urlday}{15}

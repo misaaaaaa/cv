@@ -1,12 +1,12 @@
 # Fdb version 4
-["biber cv"] 1773952289.80016 "cv.bcf" "cv.bbl" "cv" 1773953481.61689 0
-  "citations.bib" 1763043603.35478 2021 190482861c586e24f5414b8094f15197 ""
-  "cv.bcf" 1773953481.52084 108797 0f216f4f3af61705dff6f97797937044 "pdflatex"
+["biber cv"] 1796958284.1416 "cv.bcf" "cv.bbl" "cv" 1796958286.58248 0
+  "citations.bib" 1796958280.81917 1950 73dacb41486e3843d9eb154f73ac70bc ""
+  "cv.bcf" 1796958286.48903 108797 d2e666827910299692f6af68ac1eea4f "pdflatex"
   (generated)
   "cv.bbl"
   "cv.blg"
   (rewritten before read)
-["pdflatex"] 1773953480.58739 "cv.tex" "cv.pdf" "cv" 1773953481.61719 0
+["pdflatex"] 1796958285.56131 "cv.tex" "cv.pdf" "cv" 1796958286.58294 0
   "/usr/local/texlive/2025/texmf-dist/fonts/enc/dvips/cm-super/cm-super-ts1.enc" 1136849721 2900 1537cc8184ad1792082cd229ecc269f4 ""
   "/usr/local/texlive/2025/texmf-dist/fonts/enc/dvips/fontawesome5/fa5brands0.enc" 1622837620 2920 d63721872b8c77041b88e51b8f7c291d ""
   "/usr/local/texlive/2025/texmf-dist/fonts/enc/dvips/fontawesome5/fa5free1.enc" 1622837620 3042 0e2b14b9be7d01075a4c4591d5d1781b ""
@@ -43,6 +43,11 @@
   "/usr/local/texlive/2025/texmf-dist/fonts/type1/public/fontawesome5/FontAwesome5Free-Solid.pfb" 1651520503 295323 d099723373a00cc17d5ae0c9738bb5b3 ""
   "/usr/local/texlive/2025/texmf-dist/tex/context/base/mkii/supp-pdf.mkii" 1461363279 71627 94eb9990bed73c364d7f53f960cc8c5b ""
   "/usr/local/texlive/2025/texmf-dist/tex/generic/atbegshi/atbegshi.sty" 1575674566 24708 5584a51a7101caf7e6bbf1fc27d8f7b1 ""
+  "/usr/local/texlive/2025/texmf-dist/tex/generic/babel-spanish/spanish.ldf" 1622145181 26965 3b6d1655ad716f98e788b1fb9f2e87b8 ""
+  "/usr/local/texlive/2025/texmf-dist/tex/generic/babel/babel.sty" 1739572459 143388 b008e1666520ff43d0878397f2926242 ""
+  "/usr/local/texlive/2025/texmf-dist/tex/generic/babel/locale/es/babel-es.ini" 1663444672 4345 33a8cc6f0a7c6afcb84895b2c963a4e5 ""
+  "/usr/local/texlive/2025/texmf-dist/tex/generic/babel/locale/es/babel-spanish.tex" 1498512262 336 a1c472f674f6f0c25a2c95ad8c7ad024 ""
+  "/usr/local/texlive/2025/texmf-dist/tex/generic/babel/txtbabel.def" 1735765002 6945 a248d839b1f26b388440c973966647b5 ""
   "/usr/local/texlive/2025/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty" 1576625341 40635 c40361e206be584d448876bba8a64a3b ""
   "/usr/local/texlive/2025/texmf-dist/tex/generic/bitset/bitset.sty" 1576016050 33961 6b5c75130e435b2bfdb9f480a09a39f9 ""
   "/usr/local/texlive/2025/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty" 1576625223 8371 9d55b8bd010bc717624922fb3477d92e ""
@@ -71,7 +76,7 @@
   "/usr/local/texlive/2025/texmf-dist/tex/latex/biblatex/blx-compat.def" 1643926307 13919 5426dbe90e723f089052b4e908b56ef9 ""
   "/usr/local/texlive/2025/texmf-dist/tex/latex/biblatex/blx-dm.def" 1711143581 32761 18d14e3b502c120f79b2184de4e21d14 ""
   "/usr/local/texlive/2025/texmf-dist/tex/latex/biblatex/cbx/authoryear.cbx" 1566680006 3976 2d46354b304f9bc8fda915fe9215de04 ""
-  "/usr/local/texlive/2025/texmf-dist/tex/latex/biblatex/lbx/english.lbx" 1711143581 40021 daa5a82ed0967f3ac4b77cb8384cac55 ""
+  "/usr/local/texlive/2025/texmf-dist/tex/latex/biblatex/lbx/spanish.lbx" 1711143581 47926 a9a2e5a53d52e80cf54a5601aa76edd2 ""
   "/usr/local/texlive/2025/texmf-dist/tex/latex/enumitem/enumitem.sty" 1738874546 52272 63d293bc0d496619edb57585740861a2 ""
   "/usr/local/texlive/2025/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty" 1579991033 13886 d1306dcf79a944f6988e688c1785f9ce ""
   "/usr/local/texlive/2025/texmf-dist/tex/latex/etoolbox/etoolbox.sty" 1739306980 46850 d87daedc2abdc653769a6f1067849fe0 ""
@@ -121,11 +126,11 @@
   "/usr/local/texlive/2025/texmf-var/fonts/map/pdftex/updmap/pdftex.map" 1763042355 5467155 19efa205003f9ecad95fbbaa6ff24da1 ""
   "/usr/local/texlive/2025/texmf-var/web2c/pdftex/pdflatex.fmt" 1741450574 3345740 46b66fdb0378f7bf5921b5eabf1762b8 ""
   "/usr/local/texlive/2025/texmf.cnf" 1741450484 577 418a7058ec8e006d8704f60ecd22c938 ""
-  "cv.aux" 1773953481.51937 1653 d9700da049242b767147ccaf07c3dff0 "pdflatex"
-  "cv.bbl" 1773952304.02195 7283 5bf11458ab385deac1d899eb4033a1b0 "biber cv"
-  "cv.out" 1773953481.51978 1105 48960b118913da46c3fb1dca5e0a7ca4 "pdflatex"
-  "cv.run.xml" 1773953481.52163 2296 b8f24f063b2e0944d4804aaf5bc774c7 "pdflatex"
-  "cv.tex" 1773953477.38386 17057 970e6c397d3b25dff47a8789035d9bc2 ""
+  "cv.aux" 1796958286.48507 1771 229a847815ae1578f6fceda7abc3516b "pdflatex"
+  "cv.bbl" 1796958285.54195 7194 6dab8dbfa9550d96324dadcbddfc60c7 "biber cv"
+  "cv.out" 1796958286.48716 1105 48960b118913da46c3fb1dca5e0a7ca4 "pdflatex"
+  "cv.run.xml" 1796958286.49012 2296 d258a32fd7584323f480051ac8f76468 "pdflatex"
+  "cv.tex" 1796958280.81859 17787 42e0173a47344fac5989f4f547f30132 ""
   (generated)
   "cv.aux"
   "cv.bcf"
